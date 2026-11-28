@@ -1,5 +1,5 @@
 # 👨‍💻Matheus Vinicius
-**'Desenvolvedor Front-end'**
+**'Estudante de Ciência da Computação'**
 
 Olá, me chamo Matheus Vinicius, tenho 18 anos, atualmente cursando Ciência da Computação na UFFS, curto muito programar e principalmente me desafiar, espero que goste do perfil.
 
