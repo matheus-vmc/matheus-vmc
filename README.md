@@ -1,7 +1,7 @@
 # 👨‍💻Matheus Vinicius
 **'Desenvolvedor Front-end'**
 
-Olá, me chamo Matheus Vinicius, tenho 18 anos, nasci em Macapá/Amapá e estou atualmente em Chapecó/Santa Catarina, Concluí o ensino médio em escola publica, fiz um curso técnico no senai em lógica de programação e também fiz um curso profissionalizante de inglês na enjoy, onde fiz um projeto de um site para o meu tcc. Atualmente, Estou cursando Ciência da Computação na UFFS.
+Olá, me chamo Matheus Vinicius, tenho 18 anos, atualmente cursando Ciência da Computação na UFFS, curto muito programar e principalmente me desafiar, espero que goste do perfil.
 
 <p align="left">
       <a href="https://github.com/matheus-vmc?tab=followers">
